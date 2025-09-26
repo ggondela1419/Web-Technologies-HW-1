@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SLUview </title>
+    <link rel="stylesheet" href="slu.css">
+</head>
+<body>
+    <header>
+        <h1>SLUview</h1>
+        <p>The place for honest reviews around SLU and the midwest.</p>
+        <nav>
+            <a href="#filters">Navigation</a>
+            <a href="#featured">Featured Businesses</a>
+            <a href="#reviews">Recent Reviews</a>
+        </nav>
+    </header>
+
+    <main class="row">
+        <aside id="filters" class="col col-1">
+            <h2>Filters</h2>
+            <div class="filter-group">
+                <label for="category">Category</label>"
+                <select id="category">
+                    <option>All</option>
+                    <option>Restaurants</option>
+                    <option>Coffee Shops</option>
+                    <options>Entertainment</options>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="price">Price</label>
+                <select id="price">
+                    <option>$</option>
+                    <option>$$</option>
+                    <option>$$$</option>
+                    <option>$$$$</option>
+                    <option>$$$$$</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="rating">Min Rating</label>
+                <input type="number" id="rating" min="1" max="5" value="4">
+            </div>
+        </aside>
+
+        <section id="featured" class="col col-2">
+            <h2>Featured Businesses</h2>
+            <div class="card">
+                <h3>Kaldi's Coffee</h3>
+                <p><em>Coffee Shop - St Louis, MO - $ - ★ 3.9</em></p>
+                <p>Popular place for students to hangout and have great lattes and plenty of room to study.</p>
+            </div>
+            <div class="card">
+                <h3>Pappy's Smokehouse</h3>
+                <p><em>BBQ Restauraunt - St. Louis, MO - $$ - ★ 4.6</em></p>
+                <p>Well-known for their delicious ribs and a fun local vibe.</p>
+            </div>
+            <div class="card">
+                <h3>The Shedd Aquarium</h3>
+                <p><em>Museum - Chicago, IL - $$ - ★ 4.0</em></p>
+                <p>The tanks and rooms were very clean, the staff was very kind and energetic.</p>
+            </div>
+        </section>
+
+        <section id="reviews" class="col col-3">
+            <h2>Recent Reviews</h2>
+            <div class="card">
+                <p><strong>Anh N.</strong> ★ 3.0 - 2025-09-13</p>
+                <p>Coming from LA, I think my expectation for matcha quality is probably different. I found the matcha latte to be watered down and bland. I would not recommend it. I went back another time and got a black camo latte and that decent for a hojicha drink. Nothing special tho. Both times I was there, the line moved very fast, but the customer service was mid. I feel like I'm a nuisance when im simply ordering lol. Maybe it's a Chicago thing? The ambiance was incredible tho. Very grungy and lots of seats. Music is also on the louder side. I can see why it's popular. It's definitely not a chill place.</p>
+            </div>
+            <div class="card">
+            <p><Strong>Dee M.</Strong> ★ 5.0 - 2025-06-03</p>
+            <p>Omg YES! Sawada Coffee is so, so good! We got the pour over, High 5 Mocha, Camo Latte and Military Matcha Latte along with a blueberry muffin, and everything was on point. The Military Matcha Latte was a standout--it hits like a Vietnamese coffee: strong, bold, and super flavorful, but not bitter or overroasted. The pour over had bright citrus notes, especially orange zest, which also came through subtly in the mocha. So well-balanced and unique. And that muffin? Soft, fresh, with the perfect sugary crust; total comfort. The service was top notch too friendly, fast, and welcoming. Truly the icing on the cake. 5 stars all the way. Can't wait to come back!</p>
+            </div>
+            <div class="card">
+                <p><strong>Lisa S.</strong> ★ 4.0 - 2025-07-13</p>
+                <p>Loved the ambiance and overall vibe of Sawada--cool, artsy, and just the kind of place you want to hang out in for a while. I ordered an iced almond milk latte, which was just okay for me. It leaned a bit bitter, but to be fair, I didn't go for any of their signature drinks. That said, I'd definitely come back. The space itself is inviting, and I'm curious to try something a little fancier next time. A spot worth revisiting for the vibes alone.</p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
